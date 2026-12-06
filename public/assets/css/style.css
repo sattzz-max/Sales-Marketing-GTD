@@ -519,3 +519,60 @@ figcaption{padding-top:1.2rem;font-size:.95rem;color:#e1e8e2;font-weight:500;let
 .btn-play:hover{background:#fff;color:var(--forest)}
 .vbox{width:min(960px,92vw);aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}
 .vbox iframe,.vbox video{width:100%;height:100%;border:0}
+
+/* ============================================================
+   FLAT EDITORIAL STYLE (inspired by vasahotelsurabaya.com)
+   Fewer boxes: no card frames, shadows, glass panels, or rounded corners.
+   Structure comes from whitespace, thin lines, and photography.
+   ============================================================ */
+h1,h2,.eyebrow+h2{font-family:'Lora',Georgia,serif;font-weight:500}
+h2{letter-spacing:0}
+.eyebrow{letter-spacing:.28em;font-size:.72rem}
+.sec{padding:clamp(4.5rem,9vw,8.5rem) 0}
+.alt{background:var(--white)}
+.center.reveal h2::after{content:"";display:block;width:48px;height:1px;background:var(--gold);margin:1.4rem auto 0}
+
+/* About pillars: open columns separated by a thin line */
+.pillars{gap:0;margin-top:4rem}
+.pillars>div{background:none;border:0;border-radius:0;box-shadow:none;padding:.5rem 2.4rem;border-left:1px solid #dcdcd4;text-align:left}
+.pillars>div:first-child{border-left:0;padding-left:0}
+.pillars>div:hover{transform:none;box-shadow:none;border-color:#dcdcd4}
+.pillars h3{font-family:'Lora',Georgia,serif;font-weight:500;font-size:1.3rem}
+.pillars h3::before{display:none}
+
+/* Services / team / events: image + text, no card frame */
+.card,.member,.slide-card{background:none;border:0;border-radius:0;box-shadow:none;padding:0}
+.card:hover,.member:hover,.slide:hover .slide-card{transform:none;box-shadow:none;border:0}
+.card-img{border-radius:0}
+.slide .card-img{border-radius:0}
+.card h3,.member h3,.slide h3{font-family:'Lora',Georgia,serif;font-weight:500;font-size:1.2rem;margin-top:.8rem}
+.card p{margin-bottom:.4rem}
+.card .btn,.contact-row .btn{background:none;border:0;border-bottom:1px solid var(--forest);border-radius:0;color:var(--forest);padding:.4rem 0;text-align:left;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.74rem;flex:0 0 auto;align-self:flex-start}
+.card .btn:hover,.contact-row .btn:hover{background:none;color:var(--gold);border-color:var(--gold)}
+.contact-row{gap:1.4rem}
+.tag,.tag.up{background:none;border:0;border-radius:0;padding:0;color:var(--gold);letter-spacing:.08em;text-transform:uppercase}
+.ctrl .arrow{border-radius:0;box-shadow:none;background:none}
+.dots button{border-radius:0;width:22px;height:2px}
+.dots button[aria-selected=true]{transform:none;box-shadow:none;width:38px}
+
+/* Gallery: sharp, tight photo mosaic */
+.gallery{gap:.6rem}
+.g-item,.g-item img,.g-item .ph{border-radius:0}
+
+/* Buttons: sharp, outlined, minimal */
+.btn{border-radius:0;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
+
+/* Contact form: no glass box, no field boxes - underline fields only */
+.inquiry{background:none;backdrop-filter:none;-webkit-backdrop-filter:none;border:0;border-radius:0;box-shadow:none;padding:0;gap:1.8rem 2.4rem;max-width:760px;margin-inline:auto}
+.inquiry label{font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.inquiry input,.inquiry select,.inquiry textarea{background:none;border:0;border-bottom:1px solid rgba(255,255,255,.4);border-radius:0;padding:.7rem 0;color:#fff;font-size:.95rem;letter-spacing:0;text-transform:none}
+.inquiry input::placeholder,.inquiry textarea::placeholder{color:rgba(255,255,255,.4)}
+.inquiry select option{color:var(--char)}
+.inquiry input:focus,.inquiry select:focus,.inquiry textarea:focus{border-color:var(--gold);box-shadow:none}
+.inquiry button{border-radius:0;box-shadow:none;justify-self:center;grid-column:1/-1;padding:1rem 3rem;background:none;border:1px solid var(--gold);color:var(--gold)}
+.inquiry button:hover{background:var(--gold);color:var(--forest)}
+
+@media(max-width:860px){
+  .pillars>div,.pillars>div:first-child{border-left:0;border-top:1px solid #dcdcd4;padding:1.6rem 0}
+  .pillars>div:first-child{border-top:0}
+}

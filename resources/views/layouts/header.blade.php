@@ -1,4 +1,4 @@
-<?php 
+﻿<?php 
 $c = cfg(); 
 $t = $t ?? config('content.en');
 $lang = $lang ?? 'en';
@@ -11,11 +11,11 @@ $main = wa_link($c['contact']['whatsapp'], $waMsg) ?: mail_link($c['contact']['e
 <!doctype html><html lang="<?= e($lang) ?>"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title><?= !empty($pageTitle) && $pageTitle !== 'Home' && $pageTitle !== 'Beranda' ? e($pageTitle).' | ' : '' ?>Sales &amp; Marketing | <?= e($c['site_name']) ?></title>
 <meta name="description" content="Official Sales &amp; Marketing Department Taman Dayu Golf Club &amp; Resort.">
-<meta property="og:title" content="<?= e($c['site_name']) ?> — Sales &amp; Marketing"><meta property="og:type" content="website">
+<meta property="og:title" content="<?= e($c['site_name']) ?> â€” Sales &amp; Marketing"><meta property="og:type" content="website">
 <?php if ($c['domain']): ?><link rel="canonical" href="<?= e(rtrim($c['domain'],'/')) ?>/"><?php endif; ?>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23183D30'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23B69A64'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="<?= e(url('assets/css/style.css')) ?>">
 </head><body>
 <header class="site-header" id="top"><div class="wrap bar">
