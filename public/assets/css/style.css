@@ -576,3 +576,13 @@ h2{letter-spacing:0}
   .pillars>div,.pillars>div:first-child{border-left:0;border-top:1px solid #dcdcd4;padding:1.6rem 0}
   .pillars>div:first-child{border-top:0}
 }
+
+/* ===== Navbar: no underline; color change on hover, faded when active/pressed ===== */
+nav a:not(.btn){border-bottom:0!important;transition:color .25s,opacity .25s}
+nav a:not(.btn):hover{color:var(--gold);border-color:transparent}
+nav a:not(.btn).active{color:var(--gold);opacity:.6;border-color:transparent}
+nav a:not(.btn):active{opacity:.45}
+@media(max-width:860px){
+  nav a:not(.btn){border-bottom:0!important;padding-left:0}
+  nav a:not(.btn):hover,nav a:not(.btn).active{padding-left:0;border-color:transparent}
+}
