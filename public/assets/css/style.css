@@ -586,3 +586,16 @@ nav a:not(.btn):active{opacity:.45}
   nav a:not(.btn){border-bottom:0!important;padding-left:0}
   nav a:not(.btn):hover,nav a:not(.btn).active{padding-left:0;border-color:transparent}
 }
+
+/* ===== Custom select (Service Inquiry) ===== */
+.cselect{position:relative}
+.cselect-native{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+.cselect-btn{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#fff;font:inherit;font-size:.95rem;padding:.7rem 2rem .7rem 0;cursor:pointer;position:relative;transition:border-color .25s}
+.cselect-btn::after{content:"";position:absolute;right:.35rem;top:50%;width:7px;height:7px;border-right:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:translateY(-70%) rotate(45deg);transition:transform .3s}
+.cselect.open .cselect-btn,.cselect-btn:focus-visible{border-color:var(--gold);outline:none}
+.cselect.open .cselect-btn::after{transform:translateY(-30%) rotate(-135deg)}
+.cselect-list{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:20;margin:0;padding:.4rem 0;list-style:none;background:rgba(10,28,20,.97);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(182,154,100,.45);box-shadow:0 18px 40px rgba(0,0,0,.45);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}
+.cselect.open .cselect-list{opacity:1;visibility:visible;transform:none}
+.cselect-list li{padding:.8rem 1.1rem;font-size:.9rem;color:rgba(255,255,255,.82);cursor:pointer;transition:background .2s,color .2s,padding-left .2s}
+.cselect-list li:hover{background:rgba(182,154,100,.16);color:var(--gold);padding-left:1.4rem}
+.cselect-list li[aria-selected=true]{color:var(--gold);font-weight:600}

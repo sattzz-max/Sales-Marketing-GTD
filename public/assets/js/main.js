@@ -142,3 +142,34 @@ if(vm){const box=$('.vbox',vm);let last=null;
  $('.vclose',vm).onclick=close;vm.addEventListener('click',e=>{if(e.target===vm)close();});
  addEventListener('keydown',e=>{if(!vm.hidden&&e.key==='Escape')close();});}
 })();
+
+// Custom styled dropdown (replaces the plain white native list; native <select> stays in sync for form submit)
+(function(){
+  document.querySelectorAll('.inquiry select').forEach(function(sel){
+    var wrap=document.createElement('div');wrap.className='cselect';
+    var btn=document.createElement('button');btn.type='button';btn.className='cselect-btn';
+    btn.setAttribute('aria-haspopup','listbox');btn.setAttribute('aria-expanded','false');
+    var list=document.createElement('ul');list.className='cselect-list';list.setAttribute('role','listbox');
+    function setVal(i,fire){
+      sel.selectedIndex=i;btn.textContent=sel.options[i].text;
+      list.querySelectorAll('li').forEach(function(li,k){li.setAttribute('aria-selected',k===i?'true':'false');});
+      if(fire)sel.dispatchEvent(new Event('change',{bubbles:true}));
+    }
+    Array.prototype.forEach.call(sel.options,function(o,i){
+      var li=document.createElement('li');li.setAttribute('role','option');li.textContent=o.text;
+      li.addEventListener('click',function(e){e.stopPropagation();setVal(i,true);close();btn.focus();});
+      list.appendChild(li);
+    });
+    function open(){wrap.classList.add('open');btn.setAttribute('aria-expanded','true');}
+    function close(){wrap.classList.remove('open');btn.setAttribute('aria-expanded','false');}
+    btn.addEventListener('click',function(){wrap.classList.contains('open')?close():open();});
+    document.addEventListener('click',function(e){if(!wrap.contains(e.target))close();});
+    wrap.addEventListener('keydown',function(e){
+      if(e.key==='Escape'){close();btn.focus();}
+      if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();var n=sel.selectedIndex+(e.key==='ArrowDown'?1:-1);if(n>=0&&n<sel.options.length)setVal(n,true);}
+    });
+    sel.classList.add('cselect-native');sel.tabIndex=-1;sel.setAttribute('aria-hidden','true');
+    sel.parentNode.insertBefore(wrap,sel.nextSibling);wrap.appendChild(btn);wrap.appendChild(list);
+    setVal(sel.selectedIndex,false);
+  });
+})();
