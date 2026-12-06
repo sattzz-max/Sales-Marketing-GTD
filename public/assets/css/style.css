@@ -599,3 +599,12 @@ nav a:not(.btn):active{opacity:.45}
 .cselect-list li{padding:.8rem 1.1rem;font-size:.9rem;color:rgba(255,255,255,.82);cursor:pointer;transition:background .2s,color .2s,padding-left .2s}
 .cselect-list li:hover{background:rgba(182,154,100,.16);color:var(--gold);padding-left:1.4rem}
 .cselect-list li[aria-selected=true]{color:var(--gold);font-weight:600}
+
+/* ===== Hero buttons: rounded pill style ===== */
+.hero .actions .btn{border-radius:999px;padding:.95rem 2.1rem;letter-spacing:.07em;font-weight:700;transition:transform .3s cubic-bezier(.2,0,0,1),box-shadow .3s,background .3s,color .3s,border-color .3s}
+.hero .actions .btn-gold{background:linear-gradient(135deg,#d2b57c 0%,#B69A64 55%,#a58852 100%);color:#10261c;border-color:transparent;box-shadow:0 10px 26px rgba(182,154,100,.38)}
+.hero .actions .btn-gold:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(182,154,100,.5);background:linear-gradient(135deg,#dcc18a 0%,#c4a76f 55%,#b0935b 100%)}
+.hero .actions .btn-ghost{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.55);color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hero .actions .btn-ghost:hover{transform:translateY(-3px);background:rgba(255,255,255,.95);color:var(--forest);border-color:transparent;box-shadow:0 14px 30px rgba(0,0,0,.28)}
+.hero .actions .btn-play{border-radius:999px}
+.hero .actions .btn:active{transform:translateY(-1px) scale(.98)}
