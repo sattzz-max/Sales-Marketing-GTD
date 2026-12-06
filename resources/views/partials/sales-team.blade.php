@@ -17,11 +17,17 @@
         <div class="card-img portrait">
           <?= photo($m, 'photo', $m['name'], 'FOTO') ?>
         </div>
-        <h3><?= e($m['name']) ?></h3>
-        <p class="role"><?= e($m['position']) ?></p>
-        <div class="contact-row">
-          <?= btn($t['team']['wa_btn'] ?? 'WhatsApp', wa_link($m['whatsapp'], $waMsg), 'btn btn-wa', 'wa_team') ?>
-          <?= btn($t['team']['em_btn'] ?? 'Email', mail_link($m['email']), 'btn btn-outline', 'email_team', false) ?>
+        <div class="member-body">
+          <h3><?= e($m['name']) ?></h3>
+          <p class="member-bio">
+            <strong><?= e($m['position']) ?></strong><?php if (!empty($m['bio'])): ?>. <?= e($m['bio']) ?><?php endif; ?>
+          </p>
+          <?php if ($emUrl = mail_link($m['email'])): ?>
+            <a class="member-detail" href="<?= e($emUrl) ?>" data-track="email_team"><?= e($t['team']['em_btn'] ?? 'Email') ?> <span aria-hidden="true">&rarr;</span></a>
+          <?php endif; ?>
+          <div class="member-cta">
+            <?= btn($t['team']['wa_btn'] ?? 'WhatsApp', wa_link($m['whatsapp'], $waMsg), 'btn member-pill', 'wa_team') ?>
+          </div>
         </div>
       </article>
       <?php endforeach; ?>

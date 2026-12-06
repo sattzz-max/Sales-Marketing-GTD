@@ -627,3 +627,32 @@ nav a:not(.btn):active{opacity:.45}
   .hero .actions{gap:1rem}
   .hero .actions .btn-ghost{width:auto;align-self:center;padding:.55rem .4rem}
 }
+
+/* ===== Our Team: Vasa-style clean editorial cards (3 top + 2 centered bottom) ===== */
+.team{display:flex;flex-wrap:wrap;justify-content:center;gap:1.8rem;margin-top:3.4rem}
+.member{flex:0 1 calc((100% - 3.6rem)/3);max-width:none;display:flex;flex-direction:column;gap:0;background:#F3F3F0;padding:0;border:0;border-radius:0;box-shadow:none;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.member:hover{transform:translateY(-4px);box-shadow:none;border:0}
+.member .card-img.portrait{aspect-ratio:4/3.6;border-radius:0;overflow:hidden;background:#e6e6e1}
+.member .card-img img{width:100%;height:100%;object-fit:cover;object-position:center 18%;transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.member:hover .card-img img{transform:scale(1.04)}
+.member-body{flex:1;display:flex;flex-direction:column;padding:1.75rem 1.8rem 2.15rem;text-align:left}
+.member-body h3{font-family:'Manrope',system-ui,sans-serif;font-weight:400;font-size:1.18rem;color:#3d4440;letter-spacing:.01em;margin:0 0 .85rem}
+.member-bio{font-size:.87rem;line-height:1.72;color:#626864;margin:0 0 1.25rem}
+.member-bio strong{font-weight:700;color:#2c332f}
+.member-detail{display:inline-flex;align-items:center;gap:.45rem;align-self:flex-start;text-decoration:none;font-size:.76rem;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:#555c58;transition:color .25s}
+.member-detail span{transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.member-detail:hover{color:var(--forest)}
+.member-detail:hover span{transform:translateX(4px)}
+.member-cta{margin-top:auto;padding-top:1.75rem;display:flex;justify-content:center}
+.member-pill{display:inline-flex;align-items:center;justify-content:center;min-width:186px;padding:.76rem 2.2rem;border-radius:999px;border:1px solid #2b3c35;background:transparent;color:#24332d;font-size:.76rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:background .28s,color .28s,border-color .28s,transform .25s}
+.member-pill:hover{background:var(--forest);border-color:var(--forest);color:#fff;transform:translateY(-1px)}
+
+@media(max-width:1024px){
+  .team{gap:1.5rem}
+  .member{flex:0 1 calc((100% - 1.5rem)/2)}
+}
+@media(max-width:640px){
+  .team{display:flex;flex-direction:column;gap:1.6rem}
+  .member{flex:1 1 100%;max-width:100%}
+  .member-body{padding:1.5rem 1.4rem 1.85rem}
+}

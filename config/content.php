@@ -86,6 +86,7 @@ return [
         [
           'name'     => 'Hendra Wijaya',
           'position' => 'Head of Sales & Marketing',
+          'bio'      => 'Leading strategic corporate partnerships, executive memberships, and bespoke hospitality experiences across Taman Dayu.',
           'whatsapp' => '081234567890',
           'email'    => 'hendra.wijaya@tamandayu.com',
           'photo'    => 'assets/images/team/team-01.jpg'
@@ -93,6 +94,7 @@ return [
         [
           'name'     => 'Amanda Putri',
           'position' => 'Corporate & Golf Event Specialist',
+          'bio'      => 'Curating seamless corporate gatherings, golf days, and executive retreats with dedicated end-to-end coordination.',
           'whatsapp' => '081234567891',
           'email'    => 'amanda.putri@tamandayu.com',
           'photo'    => 'assets/images/team/team-02.jpg'
@@ -100,6 +102,7 @@ return [
         [
           'name'     => 'Rizky Pratama',
           'position' => 'Tournament & Sponsorship Manager',
+          'bio'      => 'Managing championship tournaments, brand visibility packages, and prestigious sponsorship collaborations.',
           'whatsapp' => '081234567892',
           'email'    => 'rizky.pratama@tamandayu.com',
           'photo'    => 'assets/images/team/team-03.jpg'
@@ -107,6 +110,7 @@ return [
         [
           'name'     => 'Stephanie Tan',
           'position' => 'Member & Guest Experience Executive',
+          'bio'      => 'Ensuring personalized service, private tee-time reservations, and memorable club moments for every guest.',
           'whatsapp' => '081234567893',
           'email'    => 'stephanie.tan@tamandayu.com',
           'photo'    => 'assets/images/team/team-04.jpg'
@@ -114,6 +118,7 @@ return [
         [
           'name'     => 'Nadia Salsabila',
           'position' => 'Resort Staycation & Banquet Specialist',
+          'bio'      => 'Arranging private hillside villa stays, gala dinners, and tailored banquet celebrations amidst mountain serenity.',
           'whatsapp' => '081234567894',
           'email'    => 'nadia.salsabila@tamandayu.com',
           'photo'    => 'assets/images/team/team-05.jpg'
@@ -305,6 +310,7 @@ return [
         [
           'name'     => 'Hendra Wijaya',
           'position' => 'Head of Sales & Marketing',
+          'bio'      => 'Memimpin strategi kemitraan korporat, keanggotaan eksklusif, dan pengalaman layanan premium di Taman Dayu.',
           'whatsapp' => '081234567890',
           'email'    => 'hendra.wijaya@tamandayu.com',
           'photo'    => 'assets/images/team/team-01.jpg'
@@ -312,6 +318,7 @@ return [
         [
           'name'     => 'Amanda Putri',
           'position' => 'Corporate & Golf Event Specialist',
+          'bio'      => 'Merancang corporate gathering, golf day, dan agenda eksekutif perusahaan dengan koordinasi menyeluruh.',
           'whatsapp' => '081234567891',
           'email'    => 'amanda.putri@tamandayu.com',
           'photo'    => 'assets/images/team/team-02.jpg'
@@ -319,6 +326,7 @@ return [
         [
           'name'     => 'Rizky Pratama',
           'position' => 'Tournament & Sponsorship Manager',
+          'bio'      => 'Mengelola penyelenggaraan turnamen resmi, paket branding lapangan, dan kerja sama sponsorship bergengsi.',
           'whatsapp' => '081234567892',
           'email'    => 'rizky.pratama@tamandayu.com',
           'photo'    => 'assets/images/team/team-03.jpg'
@@ -326,6 +334,7 @@ return [
         [
           'name'     => 'Stephanie Tan',
           'position' => 'Member & Guest Experience Executive',
+          'bio'      => 'Memastikan layanan personal, reservasi tee time privat, dan momen berkesan bagi setiap tamu klub.',
           'whatsapp' => '081234567893',
           'email'    => 'stephanie.tan@tamandayu.com',
           'photo'    => 'assets/images/team/team-04.jpg'
@@ -333,6 +342,7 @@ return [
         [
           'name'     => 'Nadia Salsabila',
           'position' => 'Resort Staycation & Banquet Specialist',
+          'bio'      => 'Menyiapkan pengalaman menginap di villa privat, gala dinner, dan acara banquet dengan panorama pegunungan.',
           'whatsapp' => '081234567894',
           'email'    => 'nadia.salsabila@tamandayu.com',
           'photo'    => 'assets/images/team/team-05.jpg'
