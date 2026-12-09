@@ -3,13 +3,16 @@
 return [
   'en' => [
     'nav' => [
-      'home'    => 'Home',
-      'about'   => 'About Us',
-      'services'=> 'Services',
-      'team'    => 'Our Team',
-      'events'  => 'Events & Gallery',
-      'contact' => 'Contact',
-      'cta'     => 'Contact Our Team',
+      'home'       => 'Home',
+      'about'      => 'About Us',
+      'course'     => 'Golf Course',
+      'stays'      => 'Stays',
+      'facilities' => 'Facilities',
+      'services'   => 'Services',
+      'team'       => 'Our Team',
+      'events'     => 'Events',
+      'contact'    => 'Contact',
+      'cta'        => 'Contact Our Team',
     ],
     'hero' => [
       'badge'      => 'Sales & Marketing • Taman Dayu Golf Club & Resort',
@@ -227,13 +230,16 @@ return [
 
   'id' => [
     'nav' => [
-      'home'    => 'Beranda',
-      'about'   => 'Tentang Kami',
-      'services'=> 'Layanan',
-      'team'    => 'Tim Kami',
-      'events'  => 'Acara & Galeri',
-      'contact' => 'Kontak',
-      'cta'     => 'Hubungi Tim Kami',
+      'home'       => 'Beranda',
+      'about'      => 'Tentang Kami',
+      'course'     => 'Lapangan',
+      'stays'      => 'Akomodasi',
+      'facilities' => 'Fasilitas',
+      'services'   => 'Layanan',
+      'team'       => 'Tim Kami',
+      'events'     => 'Acara',
+      'contact'    => 'Kontak',
+      'cta'        => 'Hubungi Tim Kami',
     ],
     'hero' => [
       'badge'      => 'Sales & Marketing • Taman Dayu Golf Club & Resort',

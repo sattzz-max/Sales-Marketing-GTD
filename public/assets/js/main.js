@@ -38,7 +38,8 @@ if(bg && nav){
 }
 
 const links=$$('#nav a[href^="#"]');
-const so=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){const id=en.target.id==='gallery'?'events':en.target.id;links.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+id));}}),{rootMargin:'-40% 0px -50% 0px'});
+const navMap={gallery:'events','driving-range':'facilities',about:'home'};
+const so=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){const id=navMap[en.target.id]||en.target.id;links.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+id));}}),{rootMargin:'-35% 0px -55% 0px'});
 $$('main section[id]').forEach(s=>so.observe(s));
 const ro=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');ro.unobserve(en.target);}}),{threshold:.12});
 $$('.reveal').forEach(r=>ro.observe(r));
@@ -59,16 +60,37 @@ if(car){const vp=$('.viewport',car),tr=$('.track',car),sl=$$('.slide',car),dots=
  vp.addEventListener('touchend',e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)go(i+(d<0?1:-1));sx=null;manual();});
  let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{build();go(Math.min(i,max()));},120);});
  build();go(0);play();}
-// Lightbox
+// Lightbox (supports gallery .g-item and grouped .lb-trigger items for holes, stays, range, facilities)
 const lb=$('#lightbox');
-if(lb){const items=$$('.g-item'),media=$('.lb-media',lb),cap=$('figcaption',lb);let k=0,last=null;
- const show=n=>{k=(n+items.length)%items.length;const it=items[k];media.innerHTML='';media.appendChild(($('img',it)||$('.ph',it)).cloneNode(true));cap.textContent=it.dataset.caption;};
- const open=n=>{last=document.activeElement;show(n);lb.hidden=false;document.body.style.overflow='hidden';$('.lb-close',lb).focus();};
+if(lb){const media=$('.lb-media',lb),cap=$('figcaption',lb);let activeList=[],k=0,last=null;
+ const show=n=>{if(!activeList.length)return;k=(n+activeList.length)%activeList.length;const it=activeList[k];media.innerHTML='';media.appendChild(($('img',it)||$('.ph',it)).cloneNode(true));cap.textContent=it.dataset.caption||'';};
+ const open=(list,n)=>{activeList=list;last=document.activeElement;show(n);lb.hidden=false;document.body.style.overflow='hidden';$('.lb-close',lb).focus();};
  const close=()=>{lb.hidden=true;document.body.style.overflow='';last&&last.focus();};
- items.forEach((b,n)=>b.addEventListener('click',()=>open(n)));
+ const gItems=$$('.g-item');
+ gItems.forEach((b,n)=>b.addEventListener('click',()=>open(gItems,n)));
+ $$('.lb-trigger').forEach(b=>b.addEventListener('click',()=>{
+   const grp=b.dataset.lbGroup||'default';
+   const list=$$(`.lb-trigger[data-lb-group="${grp}"]`).filter(el=>!el.closest('.is-hidden'));
+   const idx=Math.max(0,list.indexOf(b));
+   open(list,idx);
+ }));
  $('.lb-close',lb).onclick=close;$('.prev',lb).onclick=()=>show(k-1);$('.next',lb).onclick=()=>show(k+1);
  lb.addEventListener('click',e=>{if(e.target===lb)close();});
  addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1);});}
+
+// Editorial filter tabs (18-Hole Front/Back/All & Stays Hotel/Bungalow/Resort)
+$$('[data-tab-group]').forEach(bar=>{
+  const key=bar.dataset.tabGroup;
+  const grid=$(`[data-filter-grid="${key}"]`);
+  if(!grid)return;
+  const tabs=$$('.ed-tab',bar);
+  const cards=$$('[data-cat]',grid);
+  tabs.forEach(tab=>tab.addEventListener('click',()=>{
+    const f=tab.dataset.filter;
+    tabs.forEach(t=>{const on=t===tab;t.classList.toggle('active',on);t.setAttribute('aria-selected',on?'true':'false');});
+    cards.forEach(c=>{const show=f==='all'||c.dataset.cat===f;c.classList.toggle('is-hidden',!show);});
+  }));
+});
 // Inquiry form: status berhasil hanya jika server mengonfirmasi
 const f=$('#inquiry');
 if(f){const st=$('.status',f);f.addEventListener('submit',async e=>{e.preventDefault();st.className='status';st.textContent='Mengirim…';

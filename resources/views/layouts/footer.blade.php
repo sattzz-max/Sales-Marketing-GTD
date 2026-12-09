@@ -15,6 +15,10 @@ $isHome = ($page ?? 'home') === 'home';
     <h3><?= e($t['footer']['nav_title']) ?></h3>
     <a href="<?= e($isHome ? '#home' : url('/?lang='.$lang.'#home')) ?>"><?= e($t['nav']['home']) ?></a>
     <a href="<?= e($isHome ? '#about' : url('/?lang='.$lang.'#about')) ?>"><?= e($t['nav']['about']) ?></a>
+    <a href="<?= e($isHome ? '#course' : url('/?lang='.$lang.'#course')) ?>"><?= e($t['nav']['course'] ?? 'Golf Course') ?></a>
+    <a href="<?= e($isHome ? '#stays' : url('/?lang='.$lang.'#stays')) ?>"><?= e($t['nav']['stays'] ?? 'Stays') ?></a>
+    <a href="<?= e($isHome ? '#driving-range' : url('/?lang='.$lang.'#driving-range')) ?>">Driving Range</a>
+    <a href="<?= e($isHome ? '#facilities' : url('/?lang='.$lang.'#facilities')) ?>"><?= e($t['nav']['facilities'] ?? 'Facilities') ?></a>
     <a href="<?= e($isHome ? '#services' : url('/?lang='.$lang.'#services')) ?>"><?= e($t['nav']['services']) ?></a>
     <a href="<?= e($isHome ? '#team' : url('/?lang='.$lang.'#team')) ?>"><?= e($t['nav']['team']) ?></a>
     <a href="<?= e($isHome ? '#events' : url('/?lang='.$lang.'#events')) ?>"><?= e($t['nav']['events']) ?></a>

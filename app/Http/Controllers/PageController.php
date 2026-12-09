@@ -27,6 +27,7 @@ class PageController extends Controller {
     }
 
     $t = config("content.$lang", config('content.en'));
+    $resort = config("resort.$lang", config('resort.en'));
 
     // Resolve hero title and description with language priority
     $heroTitle = ($S["hero_title_$lang"] ?? '') ?: $t['hero']['title'];
@@ -58,6 +59,7 @@ class PageController extends Controller {
       'c'         => $c,
       'lang'      => $lang,
       't'         => $t,
+      'resort'    => $resort,
       'services'  => $services,
       'team'      => $team,
       'events'    => $t['events']['items'],
