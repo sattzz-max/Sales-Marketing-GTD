@@ -1,4 +1,4 @@
-﻿<?php 
+<?php 
 $c = cfg(); 
 $t = $t ?? config('content.en');
 $lang = $lang ?? 'en';
