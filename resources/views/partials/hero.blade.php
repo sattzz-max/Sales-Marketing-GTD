@@ -29,7 +29,7 @@
       <span><?= e($t['hero']['badge']) ?></span>
     </div>
 
-    <h1><?= e($heroTitle) ?></h1>
+    <h1><?= nl2br(e($heroTitle)) ?></h1>
     <p class="lead"><?= e($heroDesc) ?></p>
 
     <div class="actions">

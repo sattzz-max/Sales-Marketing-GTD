@@ -49,31 +49,29 @@ nav a:not(.btn):hover,nav a.active{border-color:var(--gold)}
   position:absolute;
   inset:0;
   z-index:0;
-  /* 8-stop smooth cubic ease mask: no hard cuts or cloudy boundaries */
+  /* 8-stop smooth cubic ease mask centered cleanly at the 50% midpoint */
   -webkit-mask-image: linear-gradient(
     to right,
     transparent 0%,
-    transparent 14%,
-    rgba(0,0,0,0.02) 24%,
-    rgba(0,0,0,0.10) 34%,
-    rgba(0,0,0,0.25) 46%,
-    rgba(0,0,0,0.50) 58%,
-    rgba(0,0,0,0.76) 72%,
-    rgba(0,0,0,0.94) 86%,
-    #000 98%,
+    transparent 28%,
+    rgba(0,0,0,0.06) 36%,
+    rgba(0,0,0,0.22) 43%,
+    rgba(0,0,0,0.50) 50%,
+    rgba(0,0,0,0.78) 57%,
+    rgba(0,0,0,0.94) 65%,
+    #000 74%,
     #000 100%
   );
   mask-image: linear-gradient(
     to right,
     transparent 0%,
-    transparent 14%,
-    rgba(0,0,0,0.02) 24%,
-    rgba(0,0,0,0.10) 34%,
-    rgba(0,0,0,0.25) 46%,
-    rgba(0,0,0,0.50) 58%,
-    rgba(0,0,0,0.76) 72%,
-    rgba(0,0,0,0.94) 86%,
-    #000 98%,
+    transparent 28%,
+    rgba(0,0,0,0.06) 36%,
+    rgba(0,0,0,0.22) 43%,
+    rgba(0,0,0,0.50) 50%,
+    rgba(0,0,0,0.78) 57%,
+    rgba(0,0,0,0.94) 65%,
+    #000 74%,
     #000 100%
   );
 }
@@ -94,7 +92,7 @@ nav a:not(.btn):hover,nav a.active{border-color:var(--gold)}
   width:100%;
   height:100%;
   object-fit:cover;
-  object-position:center right;
+  object-position:center center;
   display:block;
   transform:scale(1.05);
   transition:transform 7s cubic-bezier(.25,1,.5,1);
@@ -110,17 +108,16 @@ nav a:not(.btn):hover,nav a.active{border-color:var(--gold)}
   z-index:1;
   pointer-events:none;
   background:
-    /* Left-to-right gentle dark emerald ambient tint */
+    /* Left-to-right gentle dark emerald ambient tint centered at 50% */
     linear-gradient(
       to right,
       #0e271c 0%,
-      rgba(14,39,28,0.98) 22%,
-      rgba(14,39,28,0.88) 36%,
-      rgba(14,39,28,0.68) 52%,
-      rgba(14,39,28,0.42) 68%,
-      rgba(14,39,28,0.20) 82%,
-      rgba(14,39,28,0.08) 92%,
-      rgba(14,39,28,0.02) 100%
+      rgba(14,39,28,0.98) 28%,
+      rgba(14,39,28,0.82) 39%,
+      rgba(14,39,28,0.48) 50%,
+      rgba(14,39,28,0.18) 61%,
+      rgba(14,39,28,0.04) 72%,
+      transparent 82%
     ),
     /* Top & bottom subtle vignette */
     linear-gradient(
@@ -166,7 +163,7 @@ nav a:not(.btn):hover,nav a.active{border-color:var(--gold)}
 .hero-content{
   position:relative;
   z-index:3;
-  width:min(660px, 58%);
+  width:min(620px, 52%);
   padding:clamp(3.5rem,7vw,6.5rem) 0 clamp(3.5rem,7vw,6.5rem) clamp(2rem,6vw,6rem);
 }
 
@@ -203,14 +200,14 @@ nav a:not(.btn):hover,nav a.active{border-color:var(--gold)}
 }
 
 .hero h1{
-  font-size:clamp(2.3rem, 4.8vw, 4.2rem);
-  line-height:1.06;
+  font-size:clamp(2.2rem, 4.4vw, 3.9rem);
+  line-height:1.1;
   font-weight:700;
-  letter-spacing:-.025em;
+  letter-spacing:-.02em;
   color:#fff;
   text-shadow:0 2px 20px rgba(0,0,0,.3);
   margin-bottom:1.2rem;
-  max-width:14ch;
+  max-width:19ch;
 }
 .hero .lead{
   color:#d5e5d7;

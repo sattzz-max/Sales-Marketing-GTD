@@ -16,7 +16,7 @@ return [
     ],
     'hero' => [
       'badge'      => 'Sales & Marketing • Taman Dayu Golf Club & Resort',
-      'title'      => 'More Than Golf. A Destination for Meaningful Experiences.',
+      'title'      => "More Than Golf.\nA Destination for\nMeaningful Experiences.",
       'desc'       => 'Discover opportunities, create memorable experiences, and connect with the dedicated team behind Taman Dayu Golf Club & Resort.',
       'btn_contact'=> 'Contact Sales Team',
       'btn_explore'=> 'Explore Our Services',
