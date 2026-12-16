@@ -44,11 +44,34 @@ nav a:not(.btn):hover,nav a.active{border-color:var(--gold)}
   background:radial-gradient(130% 110% at 15% 45%, #183e2e 0%, #0e271c 55%, #081710 100%);
 }
 
-/* ---- Slides layer (Full-bleed 100% edge-to-edge photo) ---- */
+/* ---- Slides layer (Full photo framed cleanly on the right, soft-blended into left emerald) ---- */
 .hero-slides{
   position:absolute;
-  inset:0;
+  top:0;
+  right:0;
+  bottom:0;
+  left:36%;
   z-index:0;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0,0,0,0.06) 8%,
+    rgba(0,0,0,0.28) 18%,
+    rgba(0,0,0,0.62) 28%,
+    rgba(0,0,0,0.88) 38%,
+    #000 48%,
+    #000 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0,0,0,0.06) 8%,
+    rgba(0,0,0,0.28) 18%,
+    rgba(0,0,0,0.62) 28%,
+    rgba(0,0,0,0.88) 38%,
+    #000 48%,
+    #000 100%
+  );
 }
 
 .hero-slide{
@@ -76,27 +99,27 @@ nav a:not(.btn):hover,nav a.active{border-color:var(--gold)}
   transform:scale(1);
 }
 
-/* ---- Subtle Translucent Scrim (Full photo visible edge-to-edge, text stays crisp) ---- */
+/* ---- Seamless Gradient Overlay (Solid emerald left -> smooth blend at center -> clear full photo right) ---- */
 .hero-overlay{
   position:absolute;
   inset:0;
   z-index:1;
   pointer-events:none;
   background:
-    /* Gentle translucent emerald scrim so full photo stays visible on left & right */
     linear-gradient(
       to right,
-      rgba(10,28,20,0.68) 0%,
-      rgba(10,28,20,0.54) 32%,
-      rgba(10,28,20,0.34) 55%,
-      rgba(10,28,20,0.16) 78%,
-      rgba(10,28,20,0.06) 100%
+      #0e271c 0%,
+      #0e271c 35%,
+      rgba(14,39,28,0.84) 44%,
+      rgba(14,39,28,0.44) 53%,
+      rgba(14,39,28,0.14) 63%,
+      transparent 74%
     ),
     /* Top & bottom subtle cinematic vignette */
     linear-gradient(
       to bottom,
       rgba(8,23,16,0.42) 0%,
-      transparent 24%,
+      transparent 22%,
       transparent 74%,
       rgba(8,23,16,0.52) 100%
     );
@@ -137,7 +160,7 @@ nav a:not(.btn):hover,nav a.active{border-color:var(--gold)}
   position:relative;
   z-index:3;
   width:min(620px, 52%);
-  padding:clamp(3.5rem,7vw,6.5rem) 0 clamp(3.5rem,7vw,6.5rem) clamp(2rem,6vw,6rem);
+  padding:clamp(2.2rem,4.5vw,4.2rem) 0 clamp(3.5rem,6vw,5.5rem) clamp(2rem,6vw,6rem);
 }
 
 /* Luxury eyebrow badge */
@@ -302,6 +325,11 @@ nav a:not(.btn):hover,nav a.active{border-color:var(--gold)}
 
 /* ---- Responsive ---- */
 @media(max-width:860px){
+  .hero-slides{
+    left:0;
+    -webkit-mask-image:none;
+    mask-image:none;
+  }
   .hero-content{
     width:min(560px,90%);
     padding:clamp(2.5rem,6vw,4rem) 4% clamp(3rem,8vw,5rem);
