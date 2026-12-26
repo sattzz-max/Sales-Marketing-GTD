@@ -49,40 +49,40 @@ return [
       ]
     ],
     'services' => [
-      'eyebrow' => 'Exclusive Offerings',
-      'title'   => 'Discover Opportunities with Taman Dayu',
-      'lead'    => 'Comprehensive services tailored for golf enthusiasts, corporate gatherings, championships, and strategic partnerships.',
+      'eyebrow' => 'PLAN YOUR VISIT',
+      'title'   => 'Golf, Stays & Events at Taman Dayu',
+      'lead'    => 'Stay for an early tee time, follow a meeting with a round of golf, or host a wedding overlooking the fairways at Green Terrace.',
       'items'   => [
         [
-          'title' => 'Golf Booking & Group Experience',
-          'desc'  => 'Organize memorable tee times and tournament-standard group playing experiences for communities, guests, and corporate VIPs.',
-          'cta'   => 'Book Your Tee Time',
-          'msg'   => 'Hello Taman Dayu Sales Team, I would like to inquire about tee times and group golf packages.'
+          'title' => 'Golf Stay & Play',
+          'desc'  => 'Pair 18 holes on our Jack Nicklaus Signature Course with a stay in the foothills of Mount Arjuno. We’ll arrange rooms and tee times for you and your playing partners.',
+          'cta'   => 'Book a Golf Stay',
+          'msg'   => 'Hello Taman Dayu Sales Team, I would like to inquire about tee times and a Stay.'
         ],
         [
-          'title' => 'Corporate Gathering & Golf Day',
-          'desc'  => 'Plan seamless company gatherings, executive retreats, outbond activities, and exclusive golf days enveloped by refreshing mountain scenery.',
-          'cta'   => 'Plan Corporate Event',
+          'title' => 'Meetings & Corporate Retreats',
+          'desc'  => 'Meet in the Welirang Meeting Room, then bring your team together over lunch or a TrackMan session at Taman Dayu Driving Range.',
+          'cta'   => 'Plan a Corporate Event',
           'msg'   => 'Hello Taman Dayu Sales Team, I would like to discuss a corporate gathering / golf day.'
         ],
         [
-          'title' => 'Tournament & Sponsorship Inquiry',
-          'desc'  => 'Official tournament hosting, course branding, and prestigious corporate sponsorship opportunities at Taman Dayu.',
-          'cta'   => 'Explore Sponsorship',
+          'title' => 'Golf Tournaments & Sponsorships',
+          'desc'  => 'Host a tournament for your golf community or company. Our golf team helps coordinate playing groups, sponsor branding and the awards presentation.',
+          'cta'   => 'Plan a Tournament',
           'msg'   => 'Hello Taman Dayu Sales Team, I would like to request tournament and sponsorship information.'
         ],
         [
-          'title' => 'Partnership & Strategic Tie-Ups',
-          'desc'  => 'Explore long-term commercial tie-ups, loyalty programs, and high-visibility cross-promotions with our resort ecosystem.',
-          'cta'   => 'Discuss Collaboration',
-          'msg'   => 'Hello Taman Dayu Sales Team, I am interested in exploring a strategic business collaboration.'
+          'title' => 'Weddings & Private Celebrations',
+          'desc'  => 'Welcome your guests to a garden reception at Green Terrace, or gather the family for a private birthday or anniversary dinner at the resort.',
+          'cta'   => 'Plan a Celebration',
+          'msg'   => 'Hello Taman Dayu Sales Team, I would like to plan a Celebration'
         ],
       ]
     ],
     'team' => [
       'eyebrow' => 'Dedicated Professionals',
       'title'   => 'Meet Our Sales & Marketing Team',
-      'lead'    => 'The professionals driving our partnerships, guest relations, and business opportunities at Taman Dayu.',
+      'lead'    => 'Our Sales & Marketing team is here to assist with golf reservations, accommodation, corporate events and partnership opportunities.',
       'wa_btn'  => 'WhatsApp',
       'em_btn'  => 'Email',
       'members' => [
@@ -131,57 +131,57 @@ return [
     'events' => [
       'eyebrow' => 'Highlights & Tournaments',
       'title'   => 'Our Events & Memorable Moments',
-      'lead'    => 'A showcase of championship tournaments, executive galas, and memorable celebrations at Taman Dayu Golf Club & Resort.',
+      'lead'    => 'Explore upcoming golf tournaments, dining events and celebrations. Look back at recent occasions shared by golf communities, families and corporate partners at Taman Dayu Golf Club & Resort.',
       'upcoming'=> 'Upcoming',
       'finished'=> 'Completed',
       'details' => 'View details →',
       'items'   => [
         [
-          'title'       => 'Taman Dayu Annual Golf Championship',
-          'event_date'  => '24 Nov 2026',
-          'category'    => 'Tournament',
+          'title'       => 'Midnight Garden Party',
+          'event_date'  => '31 Dec 2026',
+          'category'    => 'New Year’s Eve',
           'cover'       => 'assets/images/events/event-01.jpg',
-          'description' => 'Prestigious annual 18-hole championship featuring distinguished golf communities and players across Indonesia.',
+          'description' => 'Welcome 2027 at Jack’s Terrace Restaurant with a specially curated dinner, live music, a magic show, modern dance, a DJ set, tarot readings, face painting, door prizes and fireworks.',
           'upcoming'    => 1,
         ],
         [
-          'title'       => 'Corporate Executive Golf & Gala Dinner',
-          'event_date'  => '12 Dec 2026',
-          'category'    => 'Corporate',
-          'cover'       => 'assets/images/events/event-02.jpg',
-          'description' => 'An exclusive executive networking summit paired with an evening banquet and fine dining at the Clubhouse.',
-          'upcoming'    => 1,
-        ],
-        [
-          'title'       => 'Junior & Amateur Golf Coaching Clinic',
-          'event_date'  => '18 Oct 2026',
-          'category'    => 'Clinic',
-          'cover'       => 'assets/images/events/event-03.jpg',
-          'description' => 'Intensive swing mechanics and short-game masterclass led by PGA-certified professional coaches.',
-          'upcoming'    => 0,
-        ],
-        [
-          'title'       => 'Sunset Terrace Networking & Wine Evening',
+          'title'       => 'The Island Fairway Gala Anniversary Golf Tournament',
           'event_date'  => '05 Sep 2026',
-          'category'    => 'Social Event',
+          'category'    => 'Anniversary Tournament',
+          'cover'       => 'assets/images/events/event-02.jpg',
+          'description' => 'Members, golf communities and corporate partners celebrated Taman Dayu’s anniversary with a golf tournament and a Balinese-inspired gala dinner.',
+          'upcoming'    => 0,
+        ],
+        [
+          'title'       => 'Summer Breeze GOBAR',
+          'event_date'  => '15 July 2026',
+          'category'    => 'Community Golf',
+          'cover'       => 'assets/images/events/event-03.jpg',
+          'description' => 'Summer Breeze brought members, guests, golf communities and corporate partners together for a friendly round ahead of Taman Dayu’s anniversary.',
+          'upcoming'    => 0,
+        ],
+        [
+          'title'       => 'Sunrise Fairway Golf Gathering',
+          'event_date'  => '23 June 2026',
+          'category'    => 'Golf & Networking',
           'cover'       => 'assets/images/events/event-04.jpg',
-          'description' => 'A relaxed twilight gathering overlooking Mount Welirang with curated wine selections and barbecue at the Veranda.',
+          'description' => 'Golf communities and business partners shared a morning round featuring Nearest to the Pin and Nearest to the Line contests.',
           'upcoming'    => 0,
         ],
         [
-          'title'       => 'Charity Golf Invitational & Awarding',
-          'event_date'  => '22 Aug 2026',
-          'category'    => 'Charity',
+          'title'       => 'Taman Dayu Driving Range Soft Opening',
+          'event_date'  => '14 March 2026',
+          'category'    => 'Opening Event',
           'cover'       => 'assets/images/events/event-05.jpg',
-          'description' => 'Fundraising golf tournament supporting highland ecological preservation and community empowerment.',
+          'description' => 'Taman Dayu introduced its new driving range with TrackMan technology and the Automatic Tee-Up System. Golfers and local communities experienced the new practice facilities during the opening event.',
           'upcoming'    => 0,
         ],
         [
-          'title'       => 'Weekend Scramble Fun Match',
-          'event_date'  => '11 Jul 2026',
-          'category'    => 'Community',
+          'title'       => 'Indonesian Junior Golf Series',
+          'event_date'  => '25 January 2026',
+          'category'    => 'Junior Golf Tournament',
           'cover'       => 'assets/images/events/event-06.jpg',
-          'description' => 'A spirited Texas Scramble weekend fun match fostering camaraderie among club members and guests.',
+          'description' => 'Taman Dayu Golf Club & Resort welcomed 32 young golfers across several age groups for the opening round of the 2026 Indonesian Junior Golf Series. Tee Golf',
           'upcoming'    => 0,
         ],
       ]
@@ -257,8 +257,8 @@ return [
       'scroll'     => 'Gulir ke bawah',
     ],
     'about' => [
-      'eyebrow' => 'Tentang Departemen Kami',
-      'title'   => 'Mendorong Peluang. Menghadirkan Nilai.',
+      'eyebrow' => 'Sales & Marketing Services',
+      'title'   => 'Golf, Acara Perusahaan & Kemitraan',
       'lead'    => 'Departemen Sales & Marketing hadir untuk membangun hubungan dengan pelanggan dan mitra bisnis, mengembangkan peluang komersial, mempromosikan layanan yang tersedia, serta membantu menciptakan pengalaman yang bernilai bagi setiap pelanggan Taman Dayu Golf Club & Resort.',
       'pillars' => [
         [
@@ -276,40 +276,40 @@ return [
       ]
     ],
     'services' => [
-      'eyebrow' => 'Layanan Eksklusif',
-      'title'   => 'Temukan Peluang Bersama Taman Dayu',
-      'lead'    => 'Layanan terpadu yang dirancang untuk memenuhi kebutuhan bermain golf, acara korporat, turnamen, dan kemitraan bisnis.',
+      'eyebrow' => 'RENCANAKAN KUNJUNGAN ANDA',
+      'title'   => 'Golf, Liburan & Acara di Taman Dayu',
+      'lead'    => 'Menginap untuk tee time pagi, lanjutkan rapat dengan sesi golf, atau rayakan pernikahan di Green Terrace dengan pemandangan fairway.',
       'items'   => [
         [
-          'title' => 'Booking Golf & Pengalaman Grup',
-          'desc'  => 'Atur pengalaman bermain untuk grup, komunitas, atau tamu korporat Anda dengan fasilitas kejuaraan 18 hole berstandar internasional.',
-          'cta'   => 'Reservasi Tee Time',
-          'msg'   => 'Halo Tim Sales Taman Dayu, saya ingin reservasi tee time dan info paket group golf.'
+          'title' => 'Paket Stay & Play',
+          'desc'  => 'ANikmati 18 hole di lapangan rancangan Jack Nicklaus dan bermalam di kaki Gunung Welirang. Tim kami membantu mengatur kamar dan tee time untuk Anda dan rekan bermain.',
+          'cta'   => 'Pesan Stay & Play',
+          'msg'   => 'Halo Tim Sales Taman Dayu, saya ingin reservasi tee time dan info paket golf.'
         ],
         [
-          'title' => 'Corporate Gathering & Golf Day',
-          'desc'  => 'Diskusikan paket lengkap gathering perusahaan, outbond, dan golf day eksklusif dengan panorama pegunungan yang menyejukkan.',
+          'title' => 'Pertemuan & Acara Perusahaan',
+          'desc'  => 'Awali hari dengan rapat di Welirang Meeting Room, lalu ajak tim makan siang bersama atau mencoba TrackMan di Taman Dayu Driving Range.',
           'cta'   => 'Rencanakan Acara',
-          'msg'   => 'Halo Tim Sales Taman Dayu, saya ingin mendiskusikan corporate gathering / golf day.'
+          'msg'   => 'Halo Tim Sales Taman Dayu, saya ingin mendiskusikan corporate gathering.'
         ],
         [
-          'title' => 'Inquiry Turnamen & Sponsorship',
-          'desc'  => 'Informasi penyelenggaraan turnamen resmi, branding lapangan, serta peluang kemitraan sponsorship bergengsi bersama Taman Dayu.',
-          'cta'   => 'Jajaki Sponsorship',
+          'title' => 'Turnamen Golf & Sponsorship',
+          'desc'  => 'Selenggarakan turnamen untuk komunitas atau perusahaan Anda. Tim golf kami membantu mengatur grup pemain, penempatan logo sponsor, dan acara penyerahan hadiah.',
+          'cta'   => 'Rencanakan Turnamen',
           'msg'   => 'Halo Tim Sales Taman Dayu, saya ingin meminta info turnamen dan sponsorship.'
         ],
         [
-          'title' => 'Kemitraan & Kerja Sama Bisnis',
-          'desc'  => 'Jajaki kolaborasi bisnis jangka panjang, loyalty program, dan penawaran kemitraan eksklusif bersama manajemen Taman Dayu.',
-          'cta'   => 'Diskusikan Kerja Sama',
-          'msg'   => 'Halo Tim Sales Taman Dayu, saya tertarik menjajaki kerja sama bisnis strategis.'
+          'title' => 'Pernikahan & Perayaan Keluarga',
+          'desc'  => 'Sambut tamu di Green Terrace untuk resepsi di taman, atau pilih jamuan privat di resor untuk merayakan ulang tahun dan hari jadi bersama keluarga.',
+          'cta'   => 'Rencanakan Perayaan',
+          'msg'   => 'Halo Tim Sales Taman Dayu, saya ingin meminta info perayaan.'
         ],
       ]
     ],
     'team' => [
       'eyebrow' => 'Tim Profesional',
       'title'   => 'Kenali Tim Sales & Marketing Kami',
-      'lead'    => 'Orang-orang di balik kemitraan, hubungan pelanggan, dan peluang bisnis di Taman Dayu Golf Club & Resort.',
+      'lead'    => 'Tim Sales & Marketing Taman Dayu siap membantu Anda merencanakan kunjungan, reservasi golf, akomodasi, acara perusahaan, serta peluang kerja sama.',
       'wa_btn'  => 'WhatsApp',
       'em_btn'  => 'Email',
       'members' => [
@@ -358,57 +358,57 @@ return [
     'events' => [
       'eyebrow' => 'Sorotan & Turnamen',
       'title'   => 'Acara & Momen Berkesan Kami',
-      'lead'    => 'Koleksi pengalaman, turnamen kejuaraan, dan momen berkesan di Taman Dayu Golf Club & Resort.',
+      'lead'    => 'Temukan jadwal turnamen golf, acara kuliner, dan perayaan mendatang. Lihat kembali berbagai kegiatan yang mempertemukan komunitas golf, keluarga, dan mitra perusahaan di Taman Dayu Golf Club & Resort.',
       'upcoming'=> 'Mendatang',
       'finished'=> 'Selesai',
       'details' => 'Lihat detail →',
       'items'   => [
         [
-          'title'       => 'Taman Dayu Annual Golf Championship',
-          'event_date'  => '24 Nov 2026',
-          'category'    => 'Turnamen',
+          'title'       => 'Midnight Garden Party',
+          'event_date'  => '31 Dec 2026',
+          'category'    => 'New Year’s Eve',
           'cover'       => 'assets/images/events/event-01.jpg',
-          'description' => 'Turnamen golf tahunan bergengsi 18 hole dengan peserta dari berbagai komunitas golf ternama di Indonesia.',
+          'description' => 'Sambut tahun 2027 di Jack’s Terrace Restaurant dengan makan malam spesial, musik live, pertunjukan sulap, modern dance, DJ, pembacaan tarot, face painting, undian hadiah, dan pertunjukan kembang api.',
           'upcoming'    => 1,
         ],
         [
-          'title'       => 'Corporate Executive Golf & Gala Dinner',
-          'event_date'  => '12 Des 2026',
-          'category'    => 'Korporat',
-          'cover'       => 'assets/images/events/event-02.jpg',
-          'description' => 'Sesi networking eksklusif para eksekutif dan mitra korporat yang dipadukan dengan gala dinner di Clubhouse.',
-          'upcoming'    => 1,
-        ],
-        [
-          'title'       => 'Junior & Amateur Golf Coaching Clinic',
-          'event_date'  => '18 Okt 2026',
-          'category'    => 'Klinik Golf',
-          'cover'       => 'assets/images/events/event-03.jpg',
-          'description' => 'Pelatihan teknik swing dan putting intensif bersama pelatih bersertifikasi PGA untuk pemain muda.',
-          'upcoming'    => 0,
-        ],
-        [
-          'title'       => 'Sunset Terrace Networking & Wine Evening',
+          'title'       => 'The Island Fairway Gala Anniversary Golf Tournament',
           'event_date'  => '05 Sep 2026',
-          'category'    => 'Acara Sosial',
+          'category'    => 'Anniversary Tournament',
+          'cover'       => 'assets/images/events/event-02.jpg',
+          'description' => 'Taman Dayu merayakan hari jadinya bersama member, komunitas golf, dan mitra perusahaan melalui turnamen golf serta gala dinner bernuansa Bali.',
+          'upcoming'    => 0,
+        ],
+        [
+          'title'       => 'Summer Breeze Golf Bareng',
+          'event_date'  => '15 Juli 2026',
+          'category'    => 'Community Golf',
+          'cover'       => 'assets/images/events/event-03.jpg',
+          'description' => 'Menjelang hari jadi Taman Dayu, Summer Breeze menghadirkan pertandingan persahabatan bagi member, tamu, komunitas golf, dan mitra perusahaan.',
+          'upcoming'    => 0,
+        ],
+        [
+          'title'       => 'Sunrise Fairway Golf Gathering',
+          'event_date'  => '23 Juni 2026',
+          'category'    => 'Golf & Networking',
           'cover'       => 'assets/images/events/event-04.jpg',
-          'description' => 'Suasana santai sore hari menikmati panorama pegunungan dengan hidangan wine & barbecue di Veranda.',
+          'description' => 'Komunitas golf dan mitra bisnis bertemu dalam satu putaran pagi dengan berbagai kategori pertandingan, termasuk Nearest to the Pin dan Nearest to the Line.',
           'upcoming'    => 0,
         ],
         [
-          'title'       => 'Charity Golf Invitational & Awarding',
-          'event_date'  => '22 Agu 2026',
-          'category'    => 'Amal',
+          'title'       => 'Taman Dayu Driving Range Soft Opening',
+          'event_date'  => '14 Maret 2026',
+          'category'    => 'Opening Event',
           'cover'       => 'assets/images/events/event-05.jpg',
-          'description' => 'Ajang golf amal untuk mendukung pelestarian alam kawasan lereng Gunung Welirang dan komunitas sekitar.',
+          'description' => 'Taman Dayu memperkenalkan fasilitas Driving Range dengan teknologi TrackMan dan Automatic Tee-Up System. Para pegolf dan komunitas golf berkesempatan mencoba fasilitas latihan terbaru di Jawa Timur.',
           'upcoming'    => 0,
         ],
         [
-          'title'       => 'Weekend Scramble Fun Match',
-          'event_date'  => '11 Jul 2026',
-          'category'    => 'Komunitas',
+          'title'       => 'Indonesian Junior Golf Series',
+          'event_date'  => '25 Januari 2026',
+          'category'    => 'Junior Golf Tournament',
           'cover'       => 'assets/images/events/event-06.jpg',
-          'description' => 'Pertandingan santai akhir pekan sistem Texas Scramble yang ramah pemula dan penuh kebersamaan.',
+          'description' => 'Sebanyak 32 pegolf muda dari berbagai kelompok usia mengikuti seri pembuka Indonesian Junior Golf 2026 di Taman Dayu Golf Club & Resort.',
           'upcoming'    => 0,
         ],
       ]

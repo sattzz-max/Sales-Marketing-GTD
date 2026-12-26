@@ -4,9 +4,9 @@
 // Foto merujuk ke public/assets/images/team/. Anda bisa menimpa file fotonya kapan saja.
 return [
   [
-    'nama'     => 'Yasin Yusuf',
-    'jabatan'  => 'Sales Manager',
-    'whatsapp' => '085730458590',
+    'nama'     => 'Maria Veronica',
+    'jabatan'  => 'Director of Sales',
+    'whatsapp' => '08113331830',
     'email'    => 'hendra.wijaya@tamandayu.com',
     'foto'     => 'assets/images/team/team-01.jpg',
   ],
