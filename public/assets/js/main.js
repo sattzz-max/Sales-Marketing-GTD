@@ -38,7 +38,7 @@ if(bg && nav){
 }
 
 const links=$$('#nav a[href^="#"]');
-const navMap={gallery:'events','driving-range':'facilities',about:'home'};
+const navMap={gallery:'events',about:'home'};
 const so=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){const id=navMap[en.target.id]||en.target.id;links.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+id));}}),{rootMargin:'-35% 0px -55% 0px'});
 $$('main section[id]').forEach(s=>so.observe(s));
 const ro=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');ro.unobserve(en.target);}}),{threshold:.12});
