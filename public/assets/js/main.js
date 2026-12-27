@@ -126,14 +126,31 @@ $$('[data-tab-group]').forEach(bar=>{
     cards.forEach(c=>{const show=f==='all'||c.dataset.cat===f;c.classList.toggle('is-hidden',!show);});
   }));
 });
-// Inquiry form: status berhasil hanya jika server mengonfirmasi
+// Inquiry form: validasi lalu langsung kirim ke WhatsApp (+62 811-3503-121) & simpan ke server
 const f=$('#inquiry');
-if(f){const st=$('.status',f);f.addEventListener('submit',async e=>{e.preventDefault();st.className='status';st.textContent='Mengirim…';
+if(f){const st=$('.status',f);f.addEventListener('submit',async e=>{e.preventDefault();st.className='status';
+ const isId=(document.documentElement.lang||'en').toLowerCase()==='id';
+ const fd=new FormData(f);
+ const name=String(fd.get('name')||'').trim();
+ const company=String(fd.get('company')||'').trim();
+ const contact=String(fd.get('contact')||'').trim();
+ const topic=String(fd.get('topic')||'').trim();
+ const message=String(fd.get('message')||'').trim();
+ if(name.length<2){st.textContent=isId?'Isi nama lengkap Anda.':'Please enter your full name.';st.classList.add('err');return;}
+ if(contact.length<6){st.textContent=isId?'Isi nomor WhatsApp atau email yang valid.':'Please enter a valid WhatsApp number or email.';st.classList.add('err');return;}
+ if(message.length<5){st.textContent=isId?'Tulis pesan atau detail kebutuhan Anda.':'Please enter your inquiry details.';st.classList.add('err');return;}
+ const waNum=(f.dataset.wa||'628113503121').replace(/\D/g,'');
+ const lines=isId
+   ? ['Halo Tim Sales Taman Dayu, saya ingin mengirim inquiry:',`• Nama: ${name}`,company?`• Perusahaan: ${company}`:null,`• Kontak: ${contact}`,`• Layanan: ${topic}`,`• Pesan: ${message}`]
+   : ['Hello Taman Dayu Sales Team, I would like to send an inquiry:',`• Name: ${name}`,company?`• Company: ${company}`:null,`• Contact: ${contact}`,`• Service: ${topic}`,`• Message: ${message}`];
+ const waUrl=`https://wa.me/${waNum}?text=${encodeURIComponent(lines.filter(Boolean).join('\n'))}`;
+ window.open(waUrl,'_blank','noopener,noreferrer');
+ st.textContent=isId?'Mengarahkan ke WhatsApp (+62 811-3503-121)…':'Opening WhatsApp (+62 811-3503-121)…';
+ st.classList.add('ok');
  const btn=$('button[type=submit]',f);btn.disabled=true;
- try{const r=await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});const j=await r.json();
-  st.textContent=j.message;st.classList.add(j.ok?'ok':'err');
-  if(j.ok){f.reset();window.dataLayer&&window.dataLayer.push({event:'td_inquiry_success'});}
- }catch(x){st.textContent='Koneksi gagal. Data Anda belum terkirim; coba lagi.';st.classList.add('err');}
+ try{await fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:fd});window.dataLayer&&window.dataLayer.push({event:'td_inquiry_success'});}catch(x){}
+ f.reset();
+ const sel=$('select[name=topic]',f);if(sel){const cb=$('.cselect-btn',f);if(cb&&sel.options[0])cb.textContent=sel.options[0].text;}
  btn.disabled=false;});}
 // Hero photo slideshow — full-bleed auto-rotate every 4.5 s
 (()=>{

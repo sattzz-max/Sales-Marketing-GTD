@@ -6,7 +6,12 @@
     <div style="margin-bottom:1.5rem;">
       <?= btn($t['contact']['btn_wa'], $main, 'btn btn-gold', 'cta_final') ?>
     </div>
-    <form id="inquiry" class="inquiry" action="<?= e(route('inquiry.submit')) ?>" method="post" novalidate>
+<?php
+$inqWaRaw = preg_replace('/\D/', '', $c['contact']['whatsapp'] ?? '628113503121');
+if (str_starts_with($inqWaRaw, '0')) $inqWaRaw = '62'.substr($inqWaRaw, 1);
+$inqWa = $inqWaRaw ?: '628113503121';
+?>
+    <form id="inquiry" class="inquiry" action="<?= e(route('inquiry.submit')) ?>" method="post" data-wa="<?= e($inqWa) ?>" novalidate>
       <input type="hidden" name="_token" value="<?= e(csrf_token()) ?>">
       <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label><?= e($t['contact']['form_name']) ?>
