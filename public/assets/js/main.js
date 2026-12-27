@@ -66,7 +66,7 @@ if(lb){const media=$('.lb-media',lb),cap=$('figcaption',lb);let activeList=[],k=
  const show=n=>{if(!activeList.length)return;k=(n+activeList.length)%activeList.length;const it=activeList[k];media.innerHTML='';media.appendChild(($('img',it)||$('.ph',it)).cloneNode(true));cap.textContent=it.dataset.caption||'';};
  const open=(list,n)=>{activeList=list;last=document.activeElement;show(n);lb.hidden=false;document.body.style.overflow='hidden';$('.lb-close',lb).focus();};
  const close=()=>{lb.hidden=true;document.body.style.overflow='';last&&last.focus();};
- const gItems=$$('.g-item');
+ const gItems=$$('.g-item:not(.g-news)');
  gItems.forEach((b,n)=>b.addEventListener('click',()=>open(gItems,n)));
  $$('.lb-trigger').forEach(b=>b.addEventListener('click',()=>{
    const grp=b.dataset.lbGroup||'default';
@@ -77,6 +77,41 @@ if(lb){const media=$('.lb-media',lb),cap=$('figcaption',lb);let activeList=[],k=
  $('.lb-close',lb).onclick=close;$('.prev',lb).onclick=()=>show(k-1);$('.next',lb).onclick=()=>show(k+1);
  lb.addEventListener('click',e=>{if(e.target===lb)close();});
  addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1);});}
+
+// News Reader Modal (Explore Our Experiences — media coverage articles)
+const nm=$('#news-modal');
+if(nm){
+  const nItems=$$('.g-item.g-news');
+  const nMedia=$('.nm-media',nm), nMeta=$('.nm-meta',nm), nTitle=$('.nm-title',nm), nSum=$('.nm-summary',nm), nCred=$('.nm-credit',nm), nBtn=$('.nm-btn',nm);
+  let nk=0, nLast=null;
+  const showNews=n=>{
+    if(!nItems.length)return;
+    nk=(n+nItems.length)%nItems.length;
+    const it=nItems[nk];
+    nMedia.innerHTML='';
+    const imgEl=$('img',it)||$('.ph',it);
+    if(imgEl)nMedia.appendChild(imgEl.cloneNode(true));
+    nMeta.textContent=it.dataset.newsMeta||'';
+    nTitle.textContent=it.dataset.newsTitle||it.dataset.caption||'';
+    nSum.textContent=it.dataset.newsSummary||'';
+    nCred.textContent=it.dataset.newsCredit||'';
+    if(it.dataset.newsUrl){
+      nBtn.href=it.dataset.newsUrl;
+      nBtn.textContent=(it.dataset.newsCta||'Read Full Article')+' \u2197';
+      nBtn.hidden=false;
+    }else{
+      nBtn.hidden=true;
+    }
+  };
+  const openNews=n=>{nLast=document.activeElement;showNews(n);nm.hidden=false;document.body.style.overflow='hidden';$('.nm-close',nm).focus();};
+  const closeNews=()=>{nm.hidden=true;document.body.style.overflow='';nLast&&nLast.focus();};
+  nItems.forEach((b,n)=>b.addEventListener('click',()=>openNews(n)));
+  $('.nm-close',nm).onclick=closeNews;
+  $('.nm-prev',nm).onclick=()=>showNews(nk-1);
+  $('.nm-next',nm).onclick=()=>showNews(nk+1);
+  nm.addEventListener('click',e=>{if(e.target===nm)closeNews();});
+  addEventListener('keydown',e=>{if(nm.hidden)return;if(e.key==='Escape')closeNews();if(e.key==='ArrowLeft')showNews(nk-1);if(e.key==='ArrowRight')showNews(nk+1);});
+}
 
 // Editorial filter tabs (18-Hole Front/Back/All & Stays Hotel/Bungalow/Resort)
 $$('[data-tab-group]').forEach(bar=>{

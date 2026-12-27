@@ -46,6 +46,24 @@ $isHome = ($page ?? 'home') === 'home';
   <figure><div class="lb-media"></div><figcaption></figcaption></figure><button class="lb-nav next" aria-label="Foto berikutnya">&#8250;</button>
 </div>
 
+<div class="lightbox news-modal" id="news-modal" role="dialog" aria-modal="true" aria-label="Liputan Media" hidden>
+  <button class="lb-close nm-close" aria-label="Tutup">&times;</button>
+  <button class="lb-nav nm-prev" aria-label="Berita sebelumnya">&#8249;</button>
+  <article class="nm-card">
+    <div class="nm-media"></div>
+    <div class="nm-body">
+      <p class="nm-meta"></p>
+      <h3 class="nm-title"></h3>
+      <p class="nm-summary"></p>
+      <p class="nm-credit"></p>
+      <div class="nm-actions">
+        <a class="btn nm-btn" href="#" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </div>
+  </article>
+  <button class="lb-nav nm-next" aria-label="Berita berikutnya">&#8250;</button>
+</div>
+
 <div class="lightbox vmodal" id="vmodal" role="dialog" aria-modal="true" aria-label="Video" hidden>
   <button class="lb-close vclose" aria-label="Tutup video">&times;</button>
   <div class="vbox"></div>
